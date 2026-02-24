@@ -1,0 +1,20 @@
+{
+    "name": "gemini-whatsapp-bot",
+    "version": "1.0.0",
+    "description": "Bot do WhatsApp com Gemini AI 🤖",
+    "main": "src/index.js",
+    "scripts": {
+        "start": "node src/index.js",
+        "dev": "node --watch src/index.js"
+    },
+    "dependencies": {
+        "@whiskeysockets/baileys": "^6.7.16",
+        "cors": "^2.8.6",
+        "dotenv": "^16.4.7",
+        "express": "^5.2.1",
+        "open": "^11.0.0",
+        "openai": "^6.23.0",
+        "pino": "^9.6.0",
+        "qrcode-terminal": "^0.12.0"
+    }
+}
